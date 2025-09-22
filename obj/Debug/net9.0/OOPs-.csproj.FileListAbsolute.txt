@@ -1,0 +1,15 @@
+C:\projs\OOPs\OOPs-\bin\Debug\net9.0\OOPs-.exe
+C:\projs\OOPs\OOPs-\bin\Debug\net9.0\OOPs-.deps.json
+C:\projs\OOPs\OOPs-\bin\Debug\net9.0\OOPs-.runtimeconfig.json
+C:\projs\OOPs\OOPs-\bin\Debug\net9.0\OOPs-.dll
+C:\projs\OOPs\OOPs-\bin\Debug\net9.0\OOPs-.pdb
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.GeneratedMSBuildEditorConfig.editorconfig
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.AssemblyInfoInputs.cache
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.AssemblyInfo.cs
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.csproj.CoreCompileInputs.cache
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.sourcelink.json
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.dll
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\refint\OOPs-.dll
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.pdb
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\OOPs-.genruntimeconfig.cache
+C:\projs\OOPs\OOPs-\obj\Debug\net9.0\ref\OOPs-.dll
